@@ -5,7 +5,7 @@ A web-based planner that allows users to create and save tasks directly in their
 
 **Status:** `v1.0`  
 **Started:**  `12/09/2026`
-**Last Updated:** `12/09/2026`
+**Last Updated:** `28/11/2026`
 
 ## Getting Started
 
