@@ -1,7 +1,7 @@
 
 # Web based Planner
 
-> A web-based planner that allows users to create and save tasks directly in their browser.
+A web-based planner that allows users to create and save tasks directly in their browser.
 
 **Status:** `v1.0`  
 **Started:**  `12/09/2026`
